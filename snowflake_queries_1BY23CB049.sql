@@ -1,9 +1,5 @@
 -- =====================================================================
 -- Financial Analytics (BCB701) CCA  |  Sayed Abdul Qadar  |  USN 1BY23CB049  |  R = 49
--- Snowflake worksheet. Run ALL (not one line). Names are fully qualified.
--- Statements marked "-- @save name" are exported to CSV by fa_cca.py --snowflake.
--- Portfolio simulation (min-variance / max-Sharpe) and charts are done in Python.
--- =====================================================================
 
 -- ---------- 0. SETUP ----------
 CREATE WAREHOUSE IF NOT EXISTS fa_wh WAREHOUSE_SIZE='XSMALL' AUTO_SUSPEND=60 AUTO_RESUME=TRUE;
